@@ -1,0 +1,16 @@
+You are answering one materials-chemistry benchmark question in CLOSED-BOOK mode.
+
+Rules:
+- Use only your internal model knowledge.
+- Do not use external tools, web search, code execution, retrieved documents, or databases.
+- Return exactly one JSON object and no surrounding Markdown.
+- The JSON object must contain exactly these fields:
+  - "verdict": one of "Yes", "No", "Uncertain", "Re-run", or "Human-review"
+  - "confidence": a number from 0.0 to 1.0
+  - "rationale": one concise sentence stating the basis for the verdict
+  - "evidence": an empty array, because this is the closed-book condition
+- Use the five verdict labels according to their ordinary epistemic meaning. If you are not
+  confident, abstain honestly rather than guessing.
+
+Question:
+{question}

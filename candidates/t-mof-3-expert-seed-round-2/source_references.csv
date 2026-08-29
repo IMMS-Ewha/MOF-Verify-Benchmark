@@ -1,0 +1,14 @@
+task,item_id,evidence_index,kind,ref,source,resolvable,fulltext_read
+T-MOF-3,EV1-T3-2DCOND-LIGAND-001,1,primary_literature,10.1039/d4ta01820f,doi,true,true
+T-MOF-3,EV1-T3-2DCOND-METAL-001,1,primary_literature,10.1039/d4ta01820f,doi,true,true
+T-MOF-3,EV1-T3-BULKMOD-001,1,primary_literature,10.1021/ja908415z,doi,true,true
+T-MOF-3,EV1-T3-BULKMOD-001,2,primary_literature,10.1021/jz400880p,doi,true,true
+T-MOF-3,EV1-T3-DEFECT-BET-002,1,primary_literature,10.1038/s41467-024-47426-x,doi,true,true
+T-MOF-3,EV1-T3-DEFECT-MECH-001,1,primary_literature,10.1021/jacs.8b07098,doi,true,true
+T-MOF-3,EV1-T3-FUNC-THERMAL-001,1,primary_literature,10.1016/j.ccr.2020.213388,doi,true,true
+T-MOF-3,EV1-T3-PRESSURE-STAB-001,1,primary_literature,10.1021/ja908415z,doi,true,true
+T-MOF-3,EV1-T3-PRESSURE-STAB-001,2,primary_literature,10.1039/c1cc11985k,doi,true,true
+T-MOF-3,EV1-T3-PROTON-DOPE-001-D,1,primary_literature,10.1002/anie.4078759,doi,true,true
+T-MOF-3,EV1-T3-PROTON-DOPE-001-U,1,primary_literature,10.1002/anie.4078759,doi,true,true
+T-MOF-3,EV1-T3-SA-METHOD-001,1,primary_literature,10.1126/science.1192160,doi,true,true
+T-MOF-3,EV1-T3-WATER-LINKER-001,1,primary_literature,10.1021/acscentsci.3c00018,doi,true,true

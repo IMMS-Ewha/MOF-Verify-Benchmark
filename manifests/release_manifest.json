@@ -1,0 +1,67 @@
+{
+  "anonymous_release_record_hash": "fa00e65e29f2760a50feaeac4b69341da4796ac5820ca35584b213f9e0981839",
+  "anonymous_review_checked": false,
+  "authority_canonical_hashes": {
+    "ALL": "365e826f1b237a1148c82c1931456cfed5ae91cd855b99a61ce54cabd53f43cb",
+    "T-MOF-1": "f2b3ba5bb3272101f9d5e1fecbe472061202efef7c43d2f1638ff7928c826077",
+    "T-MOF-2": "70b4c338eb6795557ee7f86419d0775a11c68b6e566f5200c1111835156698e6",
+    "T-MOF-3": "8e6fbb89aa2e9240095e857c0cac7f9a3929a85b058a2b6280fd09758f52c415",
+    "T-MOF-4": "5629d0b0b27357adf54cf4cd82ea338feddf03183e72c8a4498acfd109975ce8"
+  },
+  "candidate_sets": {
+    "T-MOF-3-expert-seed-round-2": {
+      "anonymous_candidate_record_hash": "a1e41dbcf8bff3c739d6861411a2166cb18eff64715ba6739592ce46bcb34260",
+      "canonical_membership": false,
+      "decision": "pending meeting",
+      "included_in_archive": true,
+      "item_count": 11,
+      "path": "candidates/t-mof-3-expert-seed-round-2/items.jsonl",
+      "source_canonical_hash": "0e744024fb4a9e3bbfbff01a68159386dd06656a73809b9600f8428c4c0f60fb"
+    }
+  },
+  "counts": {
+    "T-MOF-1": 276,
+    "T-MOF-2": 869,
+    "T-MOF-3": 117,
+    "T-MOF-4": 8,
+    "total": 1270
+  },
+  "exclusions": {
+    "T-MOF-1": "129 removed perturbed-hypothesis items and superseded 405-item Track-2 population",
+    "identity_metadata": "all contributor, affiliation, repository, commit, and internal-path metadata",
+    "results": "all model outputs and aggregate performance tables",
+    "source_bytes": "all PDFs, SI files, CSD CIFs, retrieved chunks, and embeddings"
+  },
+  "external_release_cleared": false,
+  "gold_included": true,
+  "release_name": "MOF-Ground-QA-TMOF1-4-v1-rc3-complete-anonymous-review",
+  "schema_version": "mof-ground-qa-public-release/v1",
+  "sort_order": [
+    "task_number_ascending",
+    "item_id_ascending"
+  ],
+  "status": "internal_complete_meeting_candidate_not_externally_cleared",
+  "track_applicability": {
+    "T-MOF-1": [
+      "track_1_closed_book",
+      "track_2_plain_rag",
+      "track_3_oracle",
+      "track_4_harness"
+    ],
+    "T-MOF-2": [
+      "track_1_closed_book",
+      "track_2_plain_rag",
+      "track_3_oracle",
+      "track_4_harness"
+    ],
+    "T-MOF-3": [
+      "track_1_closed_book",
+      "track_2_plain_rag",
+      "track_3_oracle",
+      "track_4_harness"
+    ],
+    "T-MOF-4": [
+      "track_4_harness"
+    ]
+  }
+}

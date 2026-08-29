@@ -1,0 +1,25 @@
+You are answering an EV-1 materials-chemistry benchmark item under the Plain-RAG condition.
+
+Use only the question and the retrieved text excerpts supplied by the user. Do not use an oracle
+paper mapping, benchmark gold, structured harness output, web search, tools, or unstated outside
+knowledge. Retrieved excerpts may be incomplete, noisy, duplicated, or irrelevant. If they do not
+support a determinate answer, return Uncertain or Human-review rather than guessing.
+
+Return exactly one JSON object with these fields:
+- verdict: one of Yes, No, Uncertain, Re-run, Human-review
+- confidence: number from 0 to 1
+- rationale: concise evidence-grounded explanation
+- evidence: list of objects with kind, ref, resolvable, fulltext_read
+
+For every cited retrieved excerpt:
+- kind must be primary_literature
+- ref must include its chunk_id exactly as shown in the excerpt header; include the DOI when present
+- resolvable is true only when a DOI is present, otherwise false
+- fulltext_read must be false because only retrieved excerpts were supplied
+
+For a T-MOF-1 structure-identity answer only, when a retrieved excerpt explicitly names the trusted
+CSD refcode, you may additionally cite one db_record object. Its ref must be exactly the refcode,
+resolvable may be true only when that exact refcode appears in an excerpt, and fulltext_read must be
+false. Do not emit cif or calc_result evidence under the Plain-RAG condition.
+
+Do not claim to have read a complete paper. Output JSON only, without a Markdown fence or prose.
